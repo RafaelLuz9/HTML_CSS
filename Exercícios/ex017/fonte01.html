@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fontes em CSS</title>
+    <style>
+        /* aqui na primeira linha após o Style, nós devemos colocar as fontes que serão importadas, para isso usaremos a regra @import url...*/
+
+        body {
+            font-family: "Courier New";
+            /* usando como exemplo a Work Sans, aqui colocaríamos assim: font-family: 'Work Sans', Arial, Helvetica, sans-serif;*/
+            
+            text-align: justify;
+            font-style: italic;
+            /* 
+            Medidas Absolutas
+            cm, mm, in, px, pt, pc
+            
+            cm= centímetros
+            mm= milímetros
+            in= polegadas
+            px= pixels
+            pt= pontos
+            pc= paicas
+
+            Medidas Relativas
+            em, ex, rem, vw, vh, %
+
+            em= relativo ao tamanho do M(maiúsculo)da atual fonte
+            ex= relativo a altura x
+            rem= relativo a fonte configurada no Body
+            vw= largura da tela de acordo com o tamanho da tela a ser usada
+            vh= altura da tela
+            %= porcentagem
+              16px(padrão) geralmente = 1em
+            melhor usar "em"
+            */
+            font-size: 1em ;
+            font-weight: 800;
+            /* aqui que podemos aplicar o que aprendemos em pesos de fontes, weight, usando como exemplo a fonte importada WORK SANS, pois ela vai de 100 até 900, e também pode ser descrita aqui como um dos 4 tipos padrões:
+            Lighter, normal, bold e bolder(no lugar do 800 ali em cima.) */ 
+            font-style: italic;
+            /* aqui poderíamos colocar a tag text-decoration: underline;
+            que faria com que todo o texto ficasse sublinhado */
+        }
+
+        h1 {
+
+            /* shorthand font ordem:
+            - font-style -> font-variant -> font-weight -> font-size -> font-family
+
+            assim ao invés de colocar cada linha descrita poderemos fazer assim: */
+            font: italic bolder 3em 'Work Sans', sans-serif;
+        }
+
+        h2 {
+            font: bold 2em 'Work Sans';
+            /* aqui estamos usando o shorthand também.*/
+        }
+    </style>
+</head>
+    <h1>Trabalhando com  Fontes</h1>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam delectus ducimus minima quo aperiam atque facilis eum officiis iusto odio id expedita, officia at, odit, molestiae pariatur iste ea labore! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Et eligendi voluptates eius reiciendis voluptate pariatur vel. Velit laborum tempore quibusdam corporis, dolorem quod minus recusandae hic consequuntur culpa magni nihil. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Excepturi placeat alias, facilis similique recusandae, modi labore laudantium non quisquam nam consectetur. Nemo voluptatibus praesentium beatae magni ipsum optio. Molestias, at? Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia dignissimos corrupti qui eius neque. Necessitatibus veritatis, accusantium error suscipit ipsam dignissimos dolorem inventore! Eum soluta reprehenderit maiores eveniet tempora labore.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas cupiditate reprehenderit assumenda adipisci quibusdam. Explicabo repudiandae repellendus error maiores ducimus. Nulla voluptate magnam dolorem, id sint odit praesentium ab vel?</p>
+    <h2>Subtítulo do exercício</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laudantium autem, unde nulla optio aperiam quisquam veniam magnam non? Atque modi minus ab minima commodi! Unde dolores ipsum facilis hic et!</p>
+</body>
+</html>

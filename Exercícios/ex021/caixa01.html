@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo de Caixas</title>
+    <style>
+        h1 { /*box-level(block-level)*/
+            height: 380px;
+            width: 380px;
+            background-color: lightgray;
+            border-width: 10px;
+            border-style: solid;
+            border-color: darkslategray;
+            /* podemos fazer shorthands para muitos elementos:
+              border: 10px solid lightslategray;*/
+
+            padding-top: 10px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;
+            /* 
+            padding: 10px 10px 10px 10px;
+            como os 4 valores são iguais poderíamos usar outro shorthand
+            padding: 10px;
+            e se colocarmos 2 valores, um valor será reconhecido como cima e baixo,enquanto o segundo valor será reconhecido como lado e outro lado.
+            */
+
+            margin-top: 10px;
+            margin-right: auto;
+            margin-bottom: 10px;
+            margin-left: auto;
+            /* para centralizar algo em qualquer navegador devemos usar 'auto',já
+            o shorthand usado seria:
+            margin: 10px auto 10px auto*/
+
+            outline-width: 5px;
+            outline-style: dashed;
+            outline-color: salmon;
+            /* o shorthand seria:
+            outline: 5px dashed salmon;*/
+        }
+
+        a {  /*inline-level*/
+            border:10px;
+            border-style: solid;
+            border-color: red;
+
+            padding-top: 10px;
+            padding-right: 10px;
+            padding-bottom: 10px;
+            padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exemplo de caixa Block-Level</h1>
+    <p>Parágrafos também são exemplos de box-level(block-level), mas os<a href="#">links são exemplos de caixas inline-level</a>. Vamos ver como tudo isso funciona.</p>
+</body>
+</html>
